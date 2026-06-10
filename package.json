@@ -5,37 +5,26 @@
   "scripts": {
     "dev": "next -p 3007",
     "build": "next build",
-    "start": "next --openssl-legacy-provider start",
+    "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
-    "@react-google-maps/api": "^2.2.0",
-    "@sendgrid/mail": "^7.4.6",
-    "@types/google-map-react": "^2.1.2",
-    "asset-require-hook": "^1.2.0",
-    "dotenv": "^10.0.0",
-    "firebase": "^8.9.1",
+    "@sendgrid/mail": "^8.1.6",
+    "firebase": "^12.14.0",
     "framer-motion": "^4.1.17",
     "google-map-react": "^2.1.10",
-    "imagemin-mozjpeg": "^10.0.0",
-    "imagemin-optipng": "^8.0.0",
-    "next": "^14.0.1",
-    "next-optimized-images": "^2.6.2",
+    "next": "14.2.35",
     "next-seo": "^4.26.0",
-    "next-share": "^0.12.2",
-    "node-fetch": "^2.6.6",
-    "nodemailer": "^6.6.3",
-    "querystring": "^0.2.1",
+    "next-share": "^0.27.0",
     "react": "^18.2.0",
     "react-countup": "^5.1.0",
     "react-dom": "^18.2.0",
-    "react-google-maps": "^7.3.0",
     "react-icons": "^4.2.0",
     "react-image-gallery": "^1.2.7",
     "react-visibility-sensor": "^5.1.1"
   },
   "devDependencies": {
-    "eslint": "7.30.0",
-    "eslint-config-next": "11.0.1"
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.35"
   }
 }

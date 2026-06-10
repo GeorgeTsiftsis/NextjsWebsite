@@ -1,10 +1,11 @@
-const webpack = require("webpack");
-// const { parsed: myEnv } = require("dotenv").config();
-const withOptimizedImages = require("next-optimized-images");
-
-module.exports = withOptimizedImages({
+module.exports = {
   reactStrictMode: true,
   images: {
-    domains: ["firebasestorage.googleapis.com"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "firebasestorage.googleapis.com",
+      },
+    ],
   },
-});
+};
